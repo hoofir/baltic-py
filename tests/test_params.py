@@ -9,6 +9,7 @@ from baltic._params import (
     parse_timestamp,
     time_windows,
     to_datetime,
+    zone,
 )
 
 EET = timezone(timedelta(hours=2))
@@ -29,6 +30,8 @@ def test_naive_input_is_passed_through_unchanged(value, expected):
 
 
 def test_aware_input_is_converted_into_the_export_timezone():
+    assert zone("EET").key == "Europe/Helsinki"
+
     aware = datetime(2024, 6, 1, 0, 0, tzinfo=timezone.utc)
     # June: EET is UTC+3
     assert (

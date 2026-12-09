@@ -15,11 +15,12 @@ OutputFormat: TypeAlias = Literal["json", "csv", "xlsx"]
 
 TIMEZONES: tuple[str, ...] = ("EET", "CET", "UTC")
 OUTPUT_FORMATS: tuple[str, ...] = ("json", "csv", "xlsx")
+ZONEINFO_KEYS: dict[str, str] = {"EET": "Europe/Helsinki"}
 
 
 def zone(tz: str) -> ZoneInfo:
     try:
-        return ZoneInfo(tz)
+        return ZoneInfo(ZONEINFO_KEYS.get(tz, tz))
     except ZoneInfoNotFoundError as exc:  # pragma: no cover - platform dependent
         raise BalticError(
             f"no time-zone database entry for {tz!r}; install the 'tzdata' package"

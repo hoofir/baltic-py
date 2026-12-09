@@ -997,88 +997,6 @@
                 ]
             },
             {
-                "id": 39,
-                "title": "System services",
-                "type": "report",
-                "status": true,
-                "promoted": true,
-                "sticky": false,
-                "created": 1616675477,
-                "changed": 1728638007,
-                "summary": "<p>Aggregated volume of balancing energy activated from both mFRR &amp; ER mFRR product bids other purposes (system constraints, network issues) or at the request of a non-Baltic TSO. Volumes are shown based on the location of the resource.</p>",
-                "_empty_summary": true,
-                "machine_name": "system_services",
-                "default_display": "table",
-                "resolutions": [
-                    "PT15M"
-                ],
-                "tags": [
-                    94
-                ]
-            },
-            {
-                "id": 40,
-                "title": "Countertrade",
-                "type": "report",
-                "status": true,
-                "promoted": true,
-                "sticky": false,
-                "created": 1616675477,
-                "changed": 1728637987,
-                "summary": "<p>Aggregated volume of balancing energy activated from both mFRR &amp; ER mFRR product bids for congestion managament. Volumes are shown based on the location of the resource.</p>",
-                "_empty_summary": true,
-                "machine_name": "countertrade",
-                "default_display": "table",
-                "resolutions": [
-                    "PT15M"
-                ],
-                "tags": [
-                    94
-                ]
-            },
-            {
-                "id": 41,
-                "title": "Balancing energy reference prices",
-                "type": "report",
-                "status": true,
-                "promoted": true,
-                "sticky": false,
-                "created": 1616675477,
-                "changed": 1728415120,
-                "summary": "<p><span style=\"-webkit-text-stroke-width:0px;background-color:rgb(247, 248, 255);color:rgb(34, 35, 48);display:inline !important;float:none;font-family:Ginter, Inter, &quot;Helvetica Neue&quot;, BlinkMacSystemFont, -apple-system, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:n",
-                "_empty_summary": true,
-                "machine_name": "balancing_energy_prices",
-                "default_display": "table",
-                "resolutions": [
-                    "PT15M"
-                ],
-                "tags": [
-                    54,
-                    61
-                ]
-            },
-            {
-                "id": 42,
-                "title": "Imbalance prices",
-                "type": "report",
-                "status": true,
-                "promoted": true,
-                "sticky": false,
-                "created": 1616675477,
-                "changed": 1756122412,
-                "summary": "<p>The imbalance price denotes the price, which is used for the settlement of imbalances.</p>",
-                "_empty_summary": true,
-                "machine_name": "imbalance_prices",
-                "default_display": "table",
-                "resolutions": [
-                    "PT15M"
-                ],
-                "tags": [
-                    54,
-                    61
-                ]
-            },
-            {
                 "id": 43,
                 "title": "Current balancing state (legacy)",
                 "type": "report",
@@ -1316,6 +1234,88 @@
                 ],
                 "tags": [
                     94
+                ]
+            },
+            {
+                "id": 39,
+                "title": "System services",
+                "type": "report",
+                "status": true,
+                "promoted": true,
+                "sticky": false,
+                "created": 1616675477,
+                "changed": 1728638007,
+                "summary": "<p>Aggregated volume of balancing energy activated from both mFRR &amp; ER mFRR product bids other purposes (system constraints, network issues) or at the request of a non-Baltic TSO. Volumes are shown based on the location of the resource.</p>",
+                "_empty_summary": true,
+                "machine_name": "system_services",
+                "default_display": "table",
+                "resolutions": [
+                    "PT15M"
+                ],
+                "tags": [
+                    94
+                ]
+            },
+            {
+                "id": 40,
+                "title": "Countertrade",
+                "type": "report",
+                "status": true,
+                "promoted": true,
+                "sticky": false,
+                "created": 1616675477,
+                "changed": 1728637987,
+                "summary": "<p>Aggregated volume of balancing energy activated from both mFRR &amp; ER mFRR product bids for congestion managament. Volumes are shown based on the location of the resource.</p>",
+                "_empty_summary": true,
+                "machine_name": "countertrade",
+                "default_display": "table",
+                "resolutions": [
+                    "PT15M"
+                ],
+                "tags": [
+                    94
+                ]
+            },
+            {
+                "id": 41,
+                "title": "Balancing energy reference prices",
+                "type": "report",
+                "status": true,
+                "promoted": true,
+                "sticky": false,
+                "created": 1616675477,
+                "changed": 1728415120,
+                "summary": "<p><span style=\"-webkit-text-stroke-width:0px;background-color:rgb(247, 248, 255);color:rgb(34, 35, 48);display:inline !important;float:none;font-family:Ginter, Inter, &quot;Helvetica Neue&quot;, BlinkMacSystemFont, -apple-system, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:n",
+                "_empty_summary": true,
+                "machine_name": "balancing_energy_prices",
+                "default_display": "table",
+                "resolutions": [
+                    "PT15M"
+                ],
+                "tags": [
+                    54,
+                    61
+                ]
+            },
+            {
+                "id": 42,
+                "title": "Imbalance prices",
+                "type": "report",
+                "status": true,
+                "promoted": true,
+                "sticky": false,
+                "created": 1616675477,
+                "changed": 1756122412,
+                "summary": "<p>The imbalance price denotes the price, which is used for the settlement of imbalances.</p>",
+                "_empty_summary": true,
+                "machine_name": "imbalance_prices",
+                "default_display": "table",
+                "resolutions": [
+                    "PT15M"
+                ],
+                "tags": [
+                    54,
+                    61
                 ]
             }
         ],
